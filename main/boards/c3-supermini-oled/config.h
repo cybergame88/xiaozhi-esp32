@@ -35,8 +35,9 @@
 #error "OLED display type is not selected"
 #endif
 
-#define DISPLAY_MIRROR_X true
-#define DISPLAY_MIRROR_Y true
+// Display orientation: mirror X + Y together = rotate 180 deg. Set both true to flip back.
+#define DISPLAY_MIRROR_X false
+#define DISPLAY_MIRROR_Y false
 
 // TTP223 touch sensor on GPIO9 (also the on-board BOOT button).
 // GPIO9 is a strapping pin: LOW at reset = download mode. The TTP223 must be set
