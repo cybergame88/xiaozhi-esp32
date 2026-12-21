@@ -20,6 +20,6 @@ Hoặc https://espressif.github.io/esptool-js/ → địa chỉ `0x0` → chọn
 Trong môi trường ESP-IDF v6.1.1 (xem [README dự án](../../README.md)):
 ```
 python scripts/build.py c3-supermini-oled --name c3-supermini-oled
-idf.py -B "$env:TEMP\ai-hobby-build\xiaozhi_esp32\firmware\build" merge-bin
+idf.py -B "C:\temp_build\xiaozhi_esp32\firmware\build" merge-bin
 ```
 rồi chép `merged-binary.bin`, `xiaozhi.bin`, `generated_assets.bin` từ thư mục build vào đây kèm version (`PROJECT_VER` trong `CMakeLists.txt`).

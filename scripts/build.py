@@ -69,11 +69,9 @@ def _get_idf_command() -> list[str]:
         "IDF_PATH/tools/idf.py was not found."
     )
 
-# Build output lives outside OneDrive (AI-Hobby-Tools rule): %TEMP%/ai-hobby-build/...
+# Build output lives outside OneDrive (AI-Hobby-Tools rule): C:/temp_build/...
 # Override with XIAOZHI_BUILD_DIR. Flash by hand with: idf.py -B "<BUILD_DIR>" -p COMx flash monitor
-BUILD_DIR = Path(os.environ.get("XIAOZHI_BUILD_DIR") or Path(
-    os.environ.get("TEMP") or os.environ.get("TMPDIR") or "/tmp"
-) / "ai-hobby-build" / "xiaozhi_esp32" / "firmware" / "build")
+BUILD_DIR = Path(os.environ.get("XIAOZHI_BUILD_DIR") or "C:/temp_build/xiaozhi_esp32/firmware/build")
 
 
 def _run_idf(*args: str, preview: bool = False) -> None:
